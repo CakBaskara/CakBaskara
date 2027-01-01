@@ -21,6 +21,6 @@
 </table>
 
 <p align="center">
-  <picture><img src="assets/contrib-heatmap.svg?v=6964b43597762e3d" width="860" alt="Contribution heatmap"></picture>
+  <picture><img src="assets/contrib-heatmap.svg?v=4fcd095a9883d285" width="860" alt="Contribution heatmap"></picture>
 </p>
 <!-- profile-body:end -->
